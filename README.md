@@ -207,12 +207,24 @@ Contributed to procurement and logistics workflows, supporting purchasing operat
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anhdung04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub Statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhdung04&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Top Languages">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=anhdung04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+    alt="GitHub Statistics"
+    width="49%"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhdung04&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Top Languages"
+    width="49%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anhdung04&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=anhdung04&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
 </p>
 
 ## 🎓 Education
