@@ -207,16 +207,16 @@ Contributed to procurement and logistics workflows, supporting purchasing operat
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=anhdung04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
-    alt="GitHub Statistics"
-    width="49%"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhdung04&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Top Languages"
-    width="49%"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=anhdung04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=anhdung04&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anhdung04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=anhdung04&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=anhdung04&layout=compact&theme=default&hide_border=true&langs_count=8" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhdung04&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  </picture>
 </p>
 
 <p align="center">
